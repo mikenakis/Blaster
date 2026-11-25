@@ -6,6 +6,8 @@
 
 Blaster is a static website generator for markdown content.
 
+Designation: not claude-first.
+
 ## The directories
 
 Blaster operates on three directories:

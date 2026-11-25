@@ -120,4 +120,4 @@ reads markdown, applies templates and decides the output. Worth keeping:
 
 The rest (`BlasterEngine`, `View`, `ViewModel`, `content-view` / `collection-view`) is to be reworked
 along these notes. `BlasterEngine.Run` still wipes the website directory, against the incremental-output
-decision. Small known bugs are on card CL-162.
+decision. Small known bugs are in the Garden item "Small Blaster bugs".
