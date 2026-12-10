@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr" data-scheme="dark">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="{{description}}">
+	<title>{{title}}</title>
+	<link rel="canonical" href="{{url}}">
+	<link rel="stylesheet" href="style.css">
+	<meta property="og:title" content="{{title}}">
+	<meta property="og:description" content="{{description}}">
+	<meta property="og:url" content="{{url}}">
+	<meta property="og:site_name" content="{{title}}">
+	<meta property="og:type" content="website">
+	<meta property="og:updated_time" content="{{time-updated}}">
+	<meta name="twitter:title" content="{{title}}">
+	<meta name="twitter:description" content="{{description}}">
+	<link rel="alternate" type="application/rss+xml" href="index.xml">
+	<link rel="shortcut icon" href="favicon.svg">
+	<!--
+	<script async src="https://www.googletagmanager.com/gtag/js?id={{google-analytics-id}}"></script>
+	<script>
+				var doNotTrack = false;
+				if ( false ) {
+				  var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+				  var doNotTrack = (dnt == "1" || dnt == "yes");
+				}
+				if (!doNotTrack) {
+				  window.dataLayer = window.dataLayer || [];
+				  function gtag(){dataLayer.push(arguments);}
+				  gtag('js', new Date());
+				  gtag('config', '{{google-analytics-id}}');
+				}
+	</script>
+	-->
+	<link href="lato.css" type="text/css" rel="stylesheet">
+</head>
+<body class=" article-page" style="transition: background-color 0.3s;">
+	<script>
+		(function ()
+		{
+			const colorSchemeKey = 'StackColorScheme';
+			if (!localStorage.getItem(colorSchemeKey))
+				localStorage.setItem(colorSchemeKey, "auto");
+		})();
+	</script>
+	<script>
+		(function ()
+		{
+			const colorSchemeKey = 'StackColorScheme';
+			const colorSchemeItem = localStorage.getItem(colorSchemeKey);
+			const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
+
+			if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode)
+				document.documentElement.dataset.scheme = 'dark';
+			else
+				document.documentElement.dataset.scheme = 'light';
+		})();
+	</script>
+	{{content}}
+	<content-view name="old">
+	<div class="container main-container flex on-phone--column extended">
+		<aside class="sidebar left-sidebar sticky ">
+			<button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="Toggle Menu">
+				<span class="hamburger-box">
+					<span class="hamburger-inner"></span>
+				</span>
+			</button>
+			<header>
+				<ol class="menu" id="main-menu">
+					<li class="menu-bottom-section">
+						<ol class="menu">
+							<li id="dark-mode-toggle">
+								<img src="media/icons/toggle-left.svg" onload="SVGInject(this)" class="svg icon icon-tabler icon-tabler-toggle-left" />
+								<img src="media/icons/toggle-right.svg" onload="SVGInject(this)" class="svg icon icon-tabler icon-tabler-toggle-right" />
+								<!-- img src="media/icons/toggle-left.svg" class="svg icon icon-tabler icon-tabler-toggle-left" / -->
+								<!-- img src="media/icons/toggle-right.svg" class="svg icon icon-tabler icon-tabler-toggle-right" / -->
+								<!-- div style="mask: url(media/icons/toggle-left.svg) no-repeat center / contain; background-color: orange;" class="svg icon icon-tabler icon-tabler-toggle-left"></div -->
+								<!-- div style="mask: url(media/icons/toggle-right.svg) no-repeat center / contain; background-color: orange;" class="svg icon icon-tabler icon-tabler-toggle-right"></div -->
+								<!-- <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+									<path stroke="none" d="M0 0h24v24H0z"></path>
+									<circle cx="8" cy="12" r="2"></circle>
+									<rect x="2" y="6" width="20" height="12" rx="6"></rect>
+								</svg> -->
+								<!-- <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+									<path stroke="none" d="M0 0h24v24H0z"></path>
+									<circle cx="16" cy="12" r="2"></circle>
+									<rect x="2" y="6" width="20" height="12" rx="6"></rect>
+								</svg> -->
+								<span>Dark Mode</span>
+							</li>
+						</ol>
+					</li>
+				</ol>
+				<a href="https://blog2.michael.gr/"><img src="media/logo.svg" width="210" loading="lazy" alt="Logo"></a>
+				<figure class="site-avatar">
+					<a href="https://blog2.michael.gr/">
+						<img src="https://gravatar.com/avatar/8d1c5b5578843f958430afe30e0cbb2fb5092b1712d1933ea37d7bf5cb4305ed?size=400" width="400" height="400" class="site-logo" loading="lazy" alt="Avatar">
+					</a>
+				</figure>
+				<div class="site-meta">
+					<h1 class="site-name"><a href="https://localhost:1313/">Michael's Blog</a></h1>
+					<h2 class="site-description">"If it's worth doing, it's worth doing right."</h2>
+				</div>
+			</header>
+			<ul class="menu-social">
+				<li>
+					<a href="https://blog2.michael.gr/contact-via-e-mail/" title="e-Mail" rel="me">
+						<!--
+						category: Communication
+						tags: [inbox, gmail, email, envelope, message]
+						version: "1.0"
+						unicode: "eae5"
+						-->
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"></path>
+							<path d="M3 7l9 6l9 -6"></path>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="https://blog2.michael.gr/contact-via-whatsapp/" title="WhatsApp" rel="me">
+						<!--
+						tags: [logo, app, application, communication, text, messages, communicator, photos, images, videos, giphy]
+						category: Brand
+						version: "1.13"
+						unicode: "ec74"
+						-->
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"></path>
+							<path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"></path>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="https://github.com/mikenakis" target="_blank" title="GitHub" rel="me">
+						<!--
+						tags: [logo, website, hosting, project, programming, software, development]
+						category: Brand
+						version: "1.18"
+						unicode: "ec1c"
+						-->
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"></path>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="https://www.linkedin.com/in/mikenakis" target="_blank" title="LinkedIn" rel="me">
+						<!--
+						tags: [logo, website, corporation, work, business, internet]
+						category: Brand
+						version: "1.15"
+						unicode: "ec8c"
+						-->
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M8 11v5"></path>
+							<path d="M8 8v.01"></path>
+							<path d="M12 16v-5"></path>
+							<path d="M16 16v-3a2 2 0 1 0 -4 0"></path>
+							<path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4z"></path>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="https://stackoverflow.com/users/773113/mike-nakis" target="_blank" title="Stack Overflow" rel="me">
+						<!--
+						tags: [social, media, programming, website]
+						category: Brand
+						version: "1.43"
+						unicode: "ef58"
+						-->
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-1"></path>
+							<path d="M8 16h8"></path>
+							<path d="M8.322 12.582l7.956 .836"></path>
+							<path d="M8.787 9.168l7.826 1.664"></path>
+							<path d="M10.096 5.764l7.608 2.472"></path>
+						</svg>
+					</a>
+				</li>
+				<li>
+					<a href="https://twitter.com/mikenakis" target="_blank" title="Twitter" rel="me">
+						<!--
+						tags: [logo, app, application, community, social, communication, website, user, post, images, photos, comment, feedback]
+						category: Brand
+						version: "1.18"
+						unicode: "ec27"
+						-->
+						<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M22 4.01c-1 .49 -1.98 .689 -3 .99c-1.121 -1.265 -2.783 -1.335 -4.38 -.737s-2.643 2.06 -2.62 3.737v1c-3.245 .083 -6.135 -1.395 -8 -4c0 0 -4.182 7.433 4 11c-1.872 1.247 -3.739 2.088 -6 2c3.308 1.803 6.913 2.423 10.034 1.517c3.58 -1.04 6.522 -3.723 7.651 -7.742a13.84 13.84 0 0 0 .497 -3.753c0 -.249 1.51 -2.772 1.818 -4.013z"></path>
+						</svg>
+					</a>
+				</li>
+			</ul>
+			<ol class="menu" id="main-menu">
+				<li class="current">
+					<a href="https://blog2.michael.gr/">
+						<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+							<path stroke="none" d="M0 0h24v24H0z"></path>
+							<polyline points="5 12 3 12 12 3 21 12 19 12"></polyline>
+							<path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"></path>
+							<path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"></path>
+						</svg>
+						<span>Home</span>
+					</a>
+				</li>
+				<li>
+					<a href="https://blog2.michael.gr/archives/">
+						<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+							<path stroke="none" d="M0 0h24v24H0z"></path>
+							<rect x="3" y="4" width="18" height="4" rx="2"></rect>
+							<path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10"></path>
+							<line x1="10" y1="12" x2="14" y2="12"></line>
+						</svg>
+						<span>Archives</span>
+					</a>
+				</li>
+				<li>
+					<a href="https://blog2.michael.gr/search/">
+						<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+							<path stroke="none" d="M0 0h24v24H0z"></path>
+							<circle cx="10" cy="10" r="7"></circle>
+							<line x1="21" y1="21" x2="15" y2="15"></line>
+						</svg>
+						<span>Search</span>
+					</a>
+				</li>
+				<li class="menu-bottom-section">
+					<ol class="menu">
+					</ol>
+				</li>
+			</ol>
+		</aside>
+		<aside class="sidebar right-sidebar sticky">
+			<form action="/search/" class="search-form widget">
+				<p>
+					<label>Search</label>
+					<input name="keyword" required="" placeholder="Type something..." />
+					<button title="Search">
+						<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+							<path stroke="none" d="M0 0h24v24H0z"></path>
+							<circle cx="10" cy="10" r="7"></circle>
+							<line x1="21" y1="21" x2="15" y2="15"></line>
+						</svg>
+					</button>
+				</p>
+			</form>
+			<section class="widget archives">
+				<div class="widget-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-infinity" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+						<path stroke="none" d="M0 0h24v24H0z"></path>
+						<path d="M9.828 9.172a4 4 0 1 0 0 5.656 a10 10 0 0 0 2.172 -2.828a10 10 0 0 1 2.172 -2.828 a4 4 0 1 1 0 5.656a10 10 0 0 1 -2.172 -2.828a10 10 0 0 0 -2.172 -2.828"></path>
+					</svg>
+				</div>
+				<h2 class="widget-title section-title">Archives</h2>
+				<div class="widget-archive--list">
+					<div class="archives-year">
+						<a href="https://blog2.michael.gr/archives/#2025">
+							<span class="year">2025</span>
+							<span class="count">14</span>
+						</a>
+					</div>
+					<div class="archives-year">
+						<a href="https://blog2.michael.gr/archives/#2024">
+							<span class="year">2024</span>
+							<span class="count">16</span>
+						</a>
+					</div>
+					<div class="archives-year">
+						<a href="https://blog2.michael.gr/archives/#2023">
+							<span class="year">2023</span>
+							<span class="count">20</span>
+						</a>
+					</div>
+					<div class="archives-year">
+						<a href="https://blog2.michael.gr/archives/#2022">
+							<span class="year">2022</span>
+							<span class="count">22</span>
+						</a>
+					</div>
+				</div>
+			</section>
+			<section class="widget tagCloud">
+				<div class="widget-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-tag" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+						<path stroke="none" d="M0 0h24v24H0z"></path>
+						<path d="M11 3L20 12a1.5 1.5 0 0 1 0 2L14 20a1.5 1.5 0 0 1 -2 0L3 11v-4a4 4 0 0 1 4 -4h4"></path>
+						<circle cx="9" cy="9" r="2"></circle>
+					</svg>
+				</div>
+				<h2 class="widget-title section-title">Tags</h2>
+				<div class="tagCloud-tags">
+					<a href="https://blog2.michael.gr/tags/software-engineering/" class="font_size_133">
+						Software-Engineering
+					</a>
+					<a href="https://blog2.michael.gr/tags/papers/" class="font_size_33">
+						Papers
+					</a>
+					<a href="https://blog2.michael.gr/tags/software-architecture/" class="font_size_26">
+						Software-Architecture
+					</a>
+					<a href="https://blog2.michael.gr/tags/csharp/" class="font_size_24">
+						Csharp
+					</a>
+					<a href="https://blog2.michael.gr/tags/grumpy/" class="font_size_18">
+						Grumpy
+					</a>
+				</div>
+			</section>
+		</aside>
+		<main class="main full-width">
+			<section class="article-list">
+				<article class="main-article">
+					<div class="article-details">
+						<div class="article-title-wrapper">
+							<h2 class="article-title">
+								<a href="https://blog2.michael.gr/post/2025-09-technical-debt/">Technical debt</a>
+							</h2>
+						</div>
+						<footer class="article-time">
+							<div>
+								<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+									<path stroke="none" d="M0 0h24v24H0z"></path>
+									<path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4"></path>
+									<circle cx="18" cy="18" r="4"></circle>
+									<path d="M15 3v4"></path>
+									<path d="M7 3v4"></path>
+									<path d="M3 11h16"></path>
+									<path d="M18 16.496v1.504l1 1"></path>
+								</svg>
+								<time class="article-time--published">2025-09-17 Wed 07:28:57 UTC</time>
+							</div>
+							<div>
+								<!--
+								tags: [material, measure, time, timer, clock, sand]
+								version: "1.66"
+								category: System
+								unicode: "f146"
+								-->
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z"></path>
+									<path d="M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"></path>
+								</svg>
+								<time class="article-time--reading">4 minute read</time>
+							</div>
+						</footer>
+					</div>
+					<section class="article-content" style="margin-top: -1.5em; margin-bottom: 1.5em;">
+						<p>
+							<img src="media/sisyphus.svg" loading="lazy">
+						</p>
+						<h3 id="introduction">Introduction</h3>
+						<p>
+							The term “technical debt” refers to messy source code, data, or
+							architecture in a software system. It is commonly understood to
+							represent a vague acknowledgement that the mess should probably be fixed
+							by someone, somehow, sometime.
+						</p>
+						<p>
+							People hearing the term “technical debt” for the first time are
+							likely to guess what it means, in broad terms, and to understand that it
+							is undesirable; however, the real detriment lies in a concept which,
+							although alluded to by the term, is not spelled out, and therefore
+							hidden. As a result, people often fail to grasp the grave implications
+							of technical debt.
+						</p>
+						<p>This post sheds light at the hidden concept and shows the real problem with technical debt.</p>
+						<a href="https://blog2.michael.gr/post/2025-09-technical-debt/">Read more »</a>
+					</section>
+				</article>
+				<article class="main-article">
+					<div class="article-details">
+						<div class="article-title-wrapper">
+							<h2 class="article-title">
+								<a href="https://blog2.michael.gr/post/2025-09-refactoring/">Refactoring: strong vs weak</a>
+							</h2>
+						</div>
+						<footer class="article-time">
+							<div>
+								<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+									<path stroke="none" d="M0 0h24v24H0z"></path>
+									<path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4"></path>
+									<circle cx="18" cy="18" r="4"></circle>
+									<path d="M15 3v4"></path>
+									<path d="M7 3v4"></path>
+									<path d="M3 11h16"></path>
+									<path d="M18 16.496v1.504l1 1"></path>
+								</svg>
+								<time class="article-time--published">2025-09-12 Fri 10:50:44 UTC</time>
+							</div>
+							<div>
+								<!--
+								tags: [material, measure, time, timer, clock, sand]
+								version: "1.66"
+								category: System
+								unicode: "f146"
+								-->
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z"></path>
+									<path d="M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"></path>
+								</svg>
+								<time class="article-time--reading">4 minute read</time>
+							</div>
+						</footer>
+					</div>
+					<section class="article-content" style="margin-top: -1.5em; margin-bottom: 1.5em;">
+						<p>
+							<img src="media/refactoring.svg" loading="lazy">
+						</p>
+						<h3 id="abstract">Abstract</h3>
+						<p>Two distinctly different widely used meanings of the term <em><strong>code refactoring</strong></em> are identified and named:</p>
+						<ul>
+							<li>Changing how code works, without changing the requirements that it fulfills (refactoring in the weak sense)</li>
+							<li>Changing how code is expressed, without changing how it works (refactoring in the strong sense)</li>
+						</ul>
+						<a href="https://blog2.michael.gr/post/2025-09-refactoring/">Read more »</a>
+					</section>
+				</article>
+				<article class="main-article">
+					<div class="article-details">
+						<div class="article-title-wrapper">
+							<h2 class="article-title">
+								<a href="https://blog2.michael.gr/post/2025-08-the-perils-of-whiteboards/">The perils of whiteboards</a>
+							</h2>
+						</div>
+						<footer class="article-time">
+							<div>
+								<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+									<path stroke="none" d="M0 0h24v24H0z"></path>
+									<path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4"></path>
+									<circle cx="18" cy="18" r="4"></circle>
+									<path d="M15 3v4"></path>
+									<path d="M7 3v4"></path>
+									<path d="M3 11h16"></path>
+									<path d="M18 16.496v1.504l1 1"></path>
+								</svg>
+								<time class="article-time--published">2025-08-28 Thu 08:46:25 UTC</time>
+							</div>
+							<div>
+								<!--
+								tags: [material, measure, time, timer, clock, sand]
+								version: "1.66"
+								category: System
+								unicode: "f146"
+								-->
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z"></path>
+									<path d="M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"></path>
+								</svg>
+								<time class="article-time--reading">5 minute read</time>
+							</div>
+						</footer>
+					</div>
+					<section class="article-content" style="margin-top: -1.5em; margin-bottom: 1.5em;">
+						<p>
+							<img src="media/chimera.png" width="1600" height="952" loading="lazy" class="gallery-image" data-flex-grow="168" data-flex-basis="403px">
+						</p>
+						<h3 id="summary">Summary</h3>
+						<p>
+							Building upon the realization that conventional means of
+							software design today amount to nothing more than fancy whiteboards, we
+							examine the pitfalls, disadvantages, and consequences of designing
+							software using such tools.
+						</p>
+						<p>This post is support material for  <a href="https://blog2.michael.gr/post/2023-12-09-authoritative-technical-design/">Towards Authoritative Software Design</a>.</p>
+						<a href="https://blog2.michael.gr/post/2025-08-the-perils-of-whiteboards/">Read more »</a>
+					</section>
+				</article>
+				<article class="main-article">
+					<div class="article-details">
+						<div class="article-title-wrapper">
+							<h2 class="article-title">
+								<a href="https://blog2.michael.gr/post/2025-07-tired-light-hypothesis/">On the Tired Light Hypothesis</a>
+							</h2>
+						</div>
+						<footer class="article-time">
+							<div>
+								<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+									<path stroke="none" d="M0 0h24v24H0z"></path>
+									<path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4"></path>
+									<circle cx="18" cy="18" r="4"></circle>
+									<path d="M15 3v4"></path>
+									<path d="M7 3v4"></path>
+									<path d="M3 11h16"></path>
+									<path d="M18 16.496v1.504l1 1"></path>
+								</svg>
+								<time class="article-time--published">2025-07-06 Sun 12:50:13 UTC</time>
+							</div>
+							<div>
+								<!--
+								tags: [material, measure, time, timer, clock, sand]
+								version: "1.66"
+								category: System
+								unicode: "f146"
+								-->
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z"></path>
+									<path d="M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"></path>
+								</svg>
+								<time class="article-time--reading">10 minute read</time>
+							</div>
+						</footer>
+					</div>
+					<section class="article-content" style="margin-top: -1.5em; margin-bottom: 1.5em;">
+						<p>
+							<img src="media/tired-light.svg" loading="lazy">
+						</p>
+						<h3 id="the-static-universe">The Static Universe</h3>
+						<p>
+							The first model of cosmology that I was exposed to, as a small
+							child, was that of the static universe, because that’s all my father
+							knew. According to that model, the universe is infinite in all
+							directions, it is eternal, and it is not going anywhere. Of course I
+							accepted it, because that is what kids do: accept everything presented
+							to them as fact.
+						</p>
+						<h3 id="the-expanding-universe">The Expanding Universe</h3>
+						<p>
+							Then, during elementary school, I heard of the Big Bang and the
+							expansion of the universe; this new model of cosmology made me feel a
+							bit uncomfortable, but again I accepted it, because a) that’s what the
+							scientists said, and b) I could go to my father and tell him that he is
+							wrong.
+						</p>
+						<a href="https://blog2.michael.gr/post/2025-07-tired-light-hypothesis/">Read more »</a>
+					</section>
+				</article>
+			</section>
+			<nav class="pagination">
+				<span class="page-link current">1</span>
+				<a class="page-link" href="https://blog2.michael.gr/page/2/">2</a>
+				<span class="page-link dots">…</span>
+				<a class="page-link" href="https://blog2.michael.gr/page/42/">42</a>
+			</nav>
+			<footer class="site-footer">
+				<section class="copyright">© 2001 - 2025 Michael Belivanakis (a.k.a. Mike Nakis)</section>
+				<section class="powerby">
+					Made using <b><a href="https://obsidian.md/" target="_blank">Obsidian</a></b> and <b><a href="https://gohugo.io/" target="_blank">Hugo</a></b><br>
+					Theme based on <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank">hugo-theme-stack</a></b> by <a href="https://jimmycai.com/" target="_blank">Jimmy Cai</a><br>
+				</section>
+			</footer>
+		</main>
+	</div>
+	</content-view>
+	<script src="vibrant.js" crossorigin="anonymous"></script>
+	<script type="text/javascript" src="hugo-theme-stack.js" defer="defer"></script>
+	<script>
+		(function ()
+		{
+			const customFont = document.createElement('link');
+			customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
+			customFont.type = "text/css";
+			customFont.rel = "stylesheet";
+			document.head.appendChild(customFont);
+		}());
+	</script>
+	<script type="text/javascript">
+window.onload = () => {
+    // Find all <img> elements with a class of "svg"
+    const imgSVGs = document.querySelectorAll("img.svg");
+
+    // Loop over each found element
+    imgSVGs.forEach((img) => {
+
+        // Fetch the SVG file
+        fetch(img.getAttribute("src"))
+            .then(response => response.text())
+            .then(svgContent => {
+                // Parse the XML data from the SVG file into a DOM object for easier evaluation
+                const parser = new DOMParser();
+                const svgXML = parser.parseFromString(svgContent, 'text/xml');
+
+                // Create a new <svg> element
+                const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+
+                // Copy attributes from <img> to <svg>: class, alt, id
+                // Remove the helper class "svg"
+                svg.setAttribute("class", img.getAttribute("class"));
+                svg.classList.remove("svg");
+                if (img.getAttribute("id"))
+                    svg.setAttribute("id", img.getAttribute("id"));
+                if (img.getAttribute("alt"))
+                    svg.setAttribute("alt", img.getAttribute("alt"));
+
+                // Copy data from SVG file to <svg>: viewBox attribute, SVG path
+                svg.setAttribute("viewBox", svgXML.getElementsByTagName("svg")[0].getAttribute("viewBox"));
+                const path = svgXML.getElementsByTagName("svg")[0].querySelector("path");
+                svg.appendChild(path);
+
+                // Replace <img> with <svg>
+                img.replaceWith(svgXML);
+            })
+            .catch(error => { console.log("Error fetching SVG: ", error); });
+    });
+};
+	</script>
+
+    <h2>WebSocket Test</h2>
+    <textarea cols="60" rows="6"></textarea>
+    <button>send</button>
+    <div id="output"></div>
+
+	<script type="text/javascript">
+// http://www.websocket.org/echo.html
+const button = document.querySelector("button");
+const output = document.querySelector("#output");
+const textarea = document.querySelector("textarea");
+const wsUri = "ws://localhost:6666/ws";
+const websocket = new WebSocket(wsUri);
+
+button.addEventListener("click", onClickButton);
+
+websocket.onopen = (e) => {
+  writeToScreen("CONNECTED");
+  doSend("WebSocket rocks");
+};
+
+websocket.onclose = (e) => {
+  writeToScreen("DISCONNECTED");
+};
+
+websocket.onmessage = (e) => {
+  writeToScreen(`<span>RESPONSE: ${e.data}</span>`);
+};
+
+websocket.onerror = (e) => {
+  writeToScreen(`<span class="error">ERROR:</span> ${e.type} ${e.data}`);
+};
+
+function doSend(message) {
+  writeToScreen(`SENT: ${message}`);
+  websocket.send(message);
+}
+
+function writeToScreen(message) {
+  output.insertAdjacentHTML("afterbegin", `<p>${message}</p>`);
+}
+
+function onClickButton() {
+  const text = textarea.value;
+
+  text && doSend(text);
+  textarea.value = "";
+  textarea.focus();
+}
+	</script>
+
+	<script src="svg-inject.min.js"></script>
+
+</body>
+</html>

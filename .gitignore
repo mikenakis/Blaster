@@ -16,3 +16,6 @@
 
 # Local-build files (they contain secrets so they must never be committed.)
 /local-build*.bat
+
+# The website that Blaster generates from the template.
+/michael.gr-blaster-website/
