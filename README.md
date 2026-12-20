@@ -6,7 +6,7 @@
 
 Blaster is a static website generator for markdown content.
 
-Designation: not claude-first.
+Designation: not claude-first. (Claude never commits or pushes without asking first.)
 
 ## The directories
 
