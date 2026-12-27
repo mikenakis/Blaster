@@ -160,6 +160,10 @@ public sealed class BlasterEngine
 		View view = findView( viewModel, topLevelViews );
 		string htmlText = applyViewToViewModel( viewModel, view, topLevelViews );
 		FileItem websiteItem = websiteFileSystem.CreateItem( contentItem.FileName.WithReplacedExtension( ".html" ) );
+		// [Claude] Normalize line endings to CRLF, because the template lines carry the line endings of the template,
+		// while the lines produced by Markdig end in LF.
+		// Converting CRLF to LF first keeps existing CRLF from becoming CR CR LF.
+		htmlText = htmlText.Replace2( "\r\n", "\n" ).Replace2( "\n", "\r\n" );
 		websiteItem.WriteAllText( htmlText );
 	}
 

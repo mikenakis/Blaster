@@ -95,6 +95,8 @@ public class T101_BlasterTests : TestClass
 """;
 		string actualText = outputFileSystem.EnumerateItems().Single().ReadAllText();
 		Assert( equals( actualText, expectedText ) );
+		// [Claude] Check line endings separately, because `equals()` ignores them.
+		Assert( !actualText.Replace2( "\r\n", "" ).Contains( '\n', System.StringComparison.Ordinal ) );
 		return;
 
 		static void diagnosticConsumer( Diagnostic diagnostic )
